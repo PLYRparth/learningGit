@@ -1,0 +1,32 @@
+body{
+    background-color: rgb(36, 36, 36);
+    color:white;
+    font-family: "Open Sans";
+    font-size: 1em;
+    margin: 50px;
+}
+
+h2{
+    border: 2px solid rgb(145, 140, 146);
+    border-radius: 12px;
+}
+
+input{
+    background-color: rgb(69, 51, 66);
+    color: white;
+    border-radius: 7px;
+}
+textarea{
+    background-color: rgb(69, 51, 66);
+    color: white;
+    border-radius: 7px;
+}
+
+#dob{
+    color: rgb(184, 184, 184);
+}
+#title{
+    width: 500px;
+    background-color: rgb(101, 4, 85);
+    border-radius: 12px;
+}

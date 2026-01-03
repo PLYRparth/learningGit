@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VMM bharti form</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <center><img src="vmm.png" height="110"></center><center>
+    <div id="title">
+    <h2 align="center"> SECURITY GUARD BHARTI FORM</h2></div></center>
+
+    
+
+    <h4>Kindly fill your details accurately :</h4>
+    <form action="index.php" method="post" enctype="multipart/form-data">
+
+        <label for="username">Username :</label>
+        <input type="text" id="username" placeholder="User123"><br><br>
+        
+        <label for="password">Password : </label>
+        <input type="password" id="password"><br><br>
+
+        <label for="title">Title : </label>
+
+        <input type="radio" id="mr" value="mr" name="title">
+        <label for="mr">Mr.</label>
+        <input type="radio" id="ms" value="ms" name="title">
+        <label for="mr">Ms.</label>
+        <input type="radio" id="mrs" value="mrs" name="title">
+        <label for="mr">Mrs.</label><br><br>
+
+        <label for="email">Email :</label>
+        <input type="email" id="email" placeholder="abc@gmail.com"><br><br>
+
+        <label for="phone">Phone no :</label>
+        <input type="tel" id="phone" placeholder="1234567890"><br><br>
+
+        <label for="dob">DOB :</label>
+        <input type="date" id="dob"><br><br>
+
+        <label for="experience">Experience years:</label>
+        <input type="number" id="experience" placeholder="2"><br><br>
+
+        <label for="previous">previous exeriences :</label><br><br>  
+        <textarea id="previous" rows=" 6" cols="40"></textarea><br><br>      
+
+        <label for="ptext">Payment of ₹50 is applicable</label><br>
+
+        <label for="ptype">Payment mode :</label>
+        <select>
+            <option value="upi">UPI</option>
+            <option value="card">Card</option>
+        </select><br><br>
+
+        <input type="reset">
+        <input type="submit">
+
+
+    </form>
+</body>
+</html>
